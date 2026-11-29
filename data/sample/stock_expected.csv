@@ -1,1 +1,3 @@
 item_code; area_code; expected_qty
+ITEM001;ZONE_A;90
+ITEM002;ZONE_A;200
