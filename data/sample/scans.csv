@@ -1,1 +1,3 @@
 item_code; area_code; scanned_qty; scan_date
+ITEM001;ZONE_A;88;2026-10-03
+ITEM002;ZONE_A;200;2026-10-03
